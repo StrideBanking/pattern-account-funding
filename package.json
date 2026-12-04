@@ -1,0 +1,16 @@
+{
+  "name": "stridebanking-pattern-account-funding",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Account Funding Pattern: Fullstack CoP Verify + IBAN Ownership + Micro-Verify + Signal Risk + App Funds",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.mjs",
+    "server": "node --env-file-if-exists=.env server/index.mjs",
+    "client": "npm --prefix client start",
+    "client:build": "npm --prefix client run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
