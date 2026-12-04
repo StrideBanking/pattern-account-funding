@@ -1,6 +1,6 @@
 # StrideBanking — Pattern Account Funding
 
-Full-stack **Account Funding** reference application inspired by `plaid/pattern-account-funding` and powered by StrideBanking (`/v1/`).
+Full-stack **Account Funding** reference application powered by **StrideBanking** (`/v1/`).
 
 ## Architecture
 - **`client/`**: React + TypeScript + Vite + Tailwind CSS v4 + `@stridebanking/react` (port `3003`)
